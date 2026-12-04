@@ -11,8 +11,8 @@
 ## 运行方式
 
 ```bash
-git clone <本仓库地址>
-cd <仓库目录>
+git clone https://github.com/shengpuhu-sketch/imr-path-trajectory.git
+cd imr-path-trajectory
 pip install -r requirements.txt
 python main.py
 ```
