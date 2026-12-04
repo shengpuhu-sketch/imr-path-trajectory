@@ -1,0 +1,72 @@
+{
+  "straight_line_collision_rate": 0.78,
+  "adjusted_endpoint_cases": 11,
+  "clean_ratio_mean": 1.0190019868522515,
+  "clean_ratio_std": 0.018714110307806786,
+  "clean_ratio_max": 1.1034302632274278,
+  "seed0": {
+    "path": {
+      "resolution": 0.1,
+      "margin": 0.3,
+      "expansions": 2767,
+      "plan_time": 0.07286459999158978,
+      "path_length": 23.848604318048274,
+      "grid_path_length": 24.65498160899014,
+      "shortcut_gain": 0.03270646491368023,
+      "n_waypoints": 5,
+      "min_clearance": 0.39578430060313324,
+      "start_adjusted": false,
+      "goal_adjusted": false
+    },
+    "trajectory": {
+      "duration": 12.234874050586733,
+      "length": 23.88318483630199,
+      "max_velocity": 2.6976112648947344,
+      "max_acceleration": 1.9223375624757115,
+      "max_axis_velocity": 2.1805961823839652,
+      "max_axis_acceleration": 1.729686319379953,
+      "max_waypoint_deviation": 0.0,
+      "v_max": 3.0,
+      "a_max": 2.0,
+      "n_knots": 27,
+      "path_step": 1.0,
+      "time_scale": 1.1194119492976988,
+      "min_clearance": 0.39578430060313324,
+      "collision_free": true
+    },
+    "max_speed": 2.6976112648947344,
+    "max_acceleration": 1.9223375624757115,
+    "max_jerk": 9.883352822874489
+  },
+  "resolution": {
+    "0.05": {
+      "time_mean": 0.19915500999777577,
+      "time_std": 0.03548626878800051,
+      "length_mean": 23.785470337736072,
+      "expansions_mean": 10381.85,
+      "n": 20
+    },
+    "0.10": {
+      "time_mean": 0.07367283499042969,
+      "time_std": 0.008994567598998771,
+      "length_mean": 23.78809455214227,
+      "expansions_mean": 2940.2,
+      "n": 20
+    },
+    "0.15": {
+      "time_mean": 0.05939878501230851,
+      "time_std": 0.004254159594741762,
+      "length_mean": 23.836259088542466,
+      "expansions_mean": 1249.1,
+      "n": 20
+    },
+    "0.20": {
+      "time_mean": 0.057410379993962125,
+      "time_std": 0.003930295107671161,
+      "length_mean": 23.869279891610475,
+      "expansions_mean": 810.55,
+      "n": 20
+    }
+  },
+  "n_benchmark": 100
+}
